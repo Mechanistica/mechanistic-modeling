@@ -1,0 +1,11 @@
+
+# Mechanistica — Basic Python Environment
+# Tested with Python 3.13.15 on Windows
+
+numpy==2.6.0
+scipy==1.18.1
+matplotlib==3.11.2
+pandas==3.1.2
+sympy==1.14.0
+jupyterlab==4.7.0
+ipykernel==7.4.0

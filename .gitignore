@@ -1,0 +1,22 @@
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MATLAB
+*.asv
+*.m~
+
+# Local settings
+.vscode/
+.env
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
